@@ -39,11 +39,19 @@ Sử dụng Redux Toolkit và React Redux để quản lý dữ liệu giỏ hà
 
 ## 6. Hình ảnh giao diện
 
-- Trang chủ:<img width="324" height="651" alt="image" src="https://github.com/user-attachments/assets/b2da8ccc-37c6-49b9-836b-5843991a340e" />
+### - Trang chủ:
 
-- Chi tiết sản phẩm:<img width="335" height="655" alt="image" src="https://github.com/user-attachments/assets/64cfc026-170d-491e-a220-54b1bdb7629c" />
+  <img width="324" height="651" alt="image" src="https://github.com/user-attachments/assets/b2da8ccc-37c6-49b9-836b-5843991a340e" />
 
-- Giỏ hàng:<img width="325" height="638" alt="image" src="https://github.com/user-attachments/assets/cd2d5cb6-b235-413c-bdf0-f900c712f80d" />
+### - Chi tiết sản phẩm:
+  
+  <img width="335" height="655" alt="image" src="https://github.com/user-attachments/assets/64cfc026-170d-491e-a220-54b1bdb7629c" />
 
-- Thanh toán thành công:<img width="1036" height="793" alt="image" src="https://github.com/user-attachments/assets/973aec4b-6d2d-4a20-b214-fa7c34fccd1f" />
+### - Giỏ hàng:
+
+  <img width="325" height="638" alt="image" src="https://github.com/user-attachments/assets/cd2d5cb6-b235-413c-bdf0-f900c712f80d" />
+
+### - Thanh toán thành công:
+
+  <img width="1036" height="793" alt="image" src="https://github.com/user-attachments/assets/973aec4b-6d2d-4a20-b214-fa7c34fccd1f" />
 
