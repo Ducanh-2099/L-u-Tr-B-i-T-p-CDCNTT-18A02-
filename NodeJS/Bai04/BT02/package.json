@@ -1,0 +1,17 @@
+
+{
+  "name": "bt02-product-api",
+  "version": "1.0.0",
+  "description": "Product API using Node.js and Express",
+  "main": "Bài_02.js",
+  "scripts": {
+    "start": "node Bài_02.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
