@@ -88,13 +88,5 @@ Các bước thực hiện:
 - **Render:** https://bai-03-e632.onrender.com
 - **Trang thống kê:** https://bai-03-e632.onrender.com/stats
 
-### Hình ảnh minh chứng
+<img width="1591" height="782" alt="image" src="https://github.com/user-attachments/assets/4a3dee3f-4a56-4693-a7a4-c46dfece412d" />
 
-- Ảnh 7: Cấu hình triển khai trên Render.
-- Ảnh 8: Kết quả Deploy thành công.
-- Ảnh 9: Server Logs trên Render.
-- Ảnh 10: Ứng dụng hoạt động trên hosting.
-
-## 5. Kết luận
-
-Hoàn thành ứng dụng MiddlewareApp bằng Node.js và Express. Vận dụng Middleware để ghi nhật ký, đếm số lượng yêu cầu, kiểm soát quyền truy cập và xử lý các trạng thái HTTP. Đồng thời triển khai ứng dụng trên hosting miễn phí Render.
