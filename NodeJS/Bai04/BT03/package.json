@@ -1,0 +1,16 @@
+{
+  "name": "bt03",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Bài_03.js",
+  "scripts": {
+    "start": "node Bài_03.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
