@@ -1,4 +1,4 @@
-<img width="1286" height="727" alt="image" src="https://github.com/user-attachments/assets/c243c9e4-5613-4007-8582-cbfe8d05f8a3" /># BÀI TẬP 02 – PRODUCT API
+# BÀI TẬP 02 – PRODUCT API
 
 ## 1. Thông tin bài tập
 
