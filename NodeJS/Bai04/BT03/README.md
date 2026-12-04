@@ -85,9 +85,8 @@ Các bước thực hiện:
 
 ### Link ứng dụng đã triển khai
 
-- **Render:** 
-- **Trang chủ:** Dán link `/`.
-- **Trang thống kê:** Dán link `/stats`.
+- **Render:** https://bai-03-e632.onrender.com
+- **Trang thống kê:** https://bai-03-e632.onrender.com/stats
 
 ### Hình ảnh minh chứng
 
