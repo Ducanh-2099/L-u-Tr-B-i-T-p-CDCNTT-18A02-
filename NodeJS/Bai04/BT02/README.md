@@ -4,7 +4,7 @@
 
 - **Tên bài nộp:** Bt02
 - **Tên ứng dụng:** Product API
-- **Công nghệ:** Node.js, Express
+- **Công cụ:** Node.js, Express
 - **Ngôn ngữ:** JavaScript
 
 ## 2. Chức năng
