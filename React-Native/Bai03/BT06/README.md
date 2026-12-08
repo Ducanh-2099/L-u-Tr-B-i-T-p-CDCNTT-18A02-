@@ -1,75 +1,63 @@
+
 # BÀI TẬP 06 – OFFLINENOTEAPP
 
 ## 1. Thông tin bài tập
 
 - **Tên bài nộp:** OfflineNoteApp
 - **Tên ứng dụng:** OfflineNoteApp
-- **Công nghệ:** React Native, Expo
+- **Công cụ:** React Native, Expo
 - **Ngôn ngữ:** JavaScript
 
 ## 2. Link ứng dụng Expo
 
-[Dán link Expo Snack của OfflineNoteApp tại đây](https://snack.expo.dev/)
+https://snack.expo.dev/@ducanh-cdcntt18a/offlinenoteapp
 
 ## 3. Giới thiệu ứng dụng
 
-OfflineNoteApp là ứng dụng quản lý ghi chú ngoại tuyến, cho phép người dùng thêm, sửa, xóa, tìm kiếm, phân loại và đánh dấu ghi chú quan trọng.
+OfflineNoteApp là ứng dụng quản lý ghi chú ngoại tuyến, giúp người dùng dễ dàng thêm, chỉnh sửa, xóa, tìm kiếm và phân loại ghi chú.
 
-Ứng dụng sử dụng AsyncStorage để lưu dữ liệu, hỗ trợ khôi phục bản nháp và sử dụng Clipboard để sao chép, dán nội dung.
+Ứng dụng hỗ trợ đánh dấu ghi chú quan trọng, sao chép và dán nội dung bằng Clipboard. Dữ liệu được lưu trữ bằng AsyncStorage, giúp ghi chú và bản nháp được khôi phục khi mở lại ứng dụng.
 
-## 4. Các thành phần chính
+## 4. Các chức năng chính
+
+- Thêm, chỉnh sửa và xóa ghi chú.
+- Tìm kiếm ghi chú theo tiêu đề và nội dung.
+- Phân loại ghi chú theo danh mục.
+- Đánh dấu và lọc ghi chú quan trọng.
+- Sao chép và dán nội dung bằng Clipboard.
+- Tự động lưu dữ liệu và khôi phục bản nháp.
+- Vuốt trái để xóa, vuốt phải để đánh dấu quan trọng.
+
+## 5. Các thành phần chính
 
 | Component | Chức năng |
 |---|---|
-| App.js | Quản lý trạng thái và dữ liệu |
+| App.js | Quản lý trạng thái và dữ liệu ứng dụng |
 | Header.js | Hiển thị tiêu đề ứng dụng |
 | NoteForm.js | Thêm và chỉnh sửa ghi chú |
 | NoteItem.js | Hiển thị và xử lý thao tác ghi chú |
+| theme.js | Quản lý màu sắc giao diện |
 
-## 5. Các API sử dụng
+## 6. Các API và thư viện sử dụng
 
-- **AsyncStorage:** Lưu và khôi phục dữ liệu.
-- **AppState:** Theo dõi trạng thái ứng dụng.
+- **AsyncStorage:** Lưu và khôi phục dữ liệu ghi chú.
+- **AppState:** Theo dõi trạng thái hoạt động của ứng dụng.
 - **Clipboard:** Sao chép và dán nội dung.
 - **Keyboard:** Điều khiển bàn phím.
-- **PanResponder:** Xử lý thao tác vuốt.
-- **Alert:** Hiển thị hộp thoại xác nhận xóa.
+- **PanResponder:** Xử lý thao tác vuốt trên ghi chú.
+- **FlatList:** Hiển thị danh sách ghi chú có thể cuộn.
+- **Modal:** Hiển thị hộp thoại xác nhận thao tác xóa.
 
-## 6. Hình ảnh giao diện ứng dụng
+## 7. Hình ảnh giao diện ứng dụng
 
-### 6.1. Màn hình chính
+### 7.1. Màn hình chính
 
-![Màn hình chính](images/home.png)
+<img width="332" height="475" alt="image" src="https://github.com/user-attachments/assets/0a3a005d-b4b5-4b44-b0b7-55cb7e4152d9" />
 
-### 6.2. Thêm ghi chú
+### 7.2. Thêm ghi chú
 
-![Thêm ghi chú](images/add-note.png)
+<img width="319" height="570" alt="image" src="https://github.com/user-attachments/assets/09f804ce-3c99-49cf-bce7-f8b9d1a63d32" />
 
-### 6.3. Chỉnh sửa ghi chú
+### 7.3. Chỉnh sửa ghi chú
 
-![Chỉnh sửa ghi chú](images/edit-note.png)
-
-### 6.4. Phân loại và tìm kiếm
-
-![Tìm kiếm ghi chú](images/search.png)
-
-### 6.5. Đánh dấu ghi chú quan trọng
-
-![Ghi chú quan trọng](images/important.png)
-
-### 6.6. Xác nhận xóa ghi chú
-
-![Xóa ghi chú](images/delete.png)
-
-## 7. Kết quả
-
-- Quản lý ghi chú đầy đủ chức năng CRUD.
-- Tìm kiếm và phân loại ghi chú.
-- Lưu dữ liệu ngoại tuyến bằng AsyncStorage.
-- Tự động lưu và khôi phục bản nháp.
-- Hỗ trợ Clipboard và thao tác vuốt.
-- Giao diện tối, đơn giản và dễ sử dụng.
-
-## 8. Kết luận
-
-Hoàn thành bài tập OfflineNoteApp, vận dụng các API của React Native để xây dựng ứng dụng ghi chú có khả năng lưu trữ dữ liệu ngoại tuyến và tương tác với người dùng.
+<img width="319" height="536" alt="image" src="https://github.com/user-attachments/assets/5a39cdf8-4c2e-4a60-83dd-243d70bead38" />
